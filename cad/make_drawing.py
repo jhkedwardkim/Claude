@@ -68,7 +68,7 @@ def main(out_dxf, korean_font="malgun.ttf"):
         msp.add_lwpolyline([(x, y, 0, 0, b) for x, y, b in half], format="xyseb",
                            close=True, dxfattribs={"layer": "외형선"})
     # far-side circular edges seen through the cut
-    for y, r, lay in [(-2, 17.5, "외형선"), (-5, 17.5, "외형선"), (TPA[1], TPA[0], "치수선"), (TB[1], TB[0], "치수선"),
+    for y, r, lay in [(0, r_chamf, "외형선"), (-25, 2, "외형선"), (-2, 17.5, "외형선"), (-5, 17.5, "외형선"), (TPA[1], TPA[0], "치수선"), (TB[1], TB[0], "치수선"),
                       (T3[1], T3[0], "치수선"), (-22, T4[0], "외형선")]:
         msp.add_line((-r, y), (r, y), dxfattribs={"layer": lay})
     msp.add_line((0, 4), (0, -29), dxfattribs={"layer": "중심선"})

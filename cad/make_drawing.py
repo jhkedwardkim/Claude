@@ -11,10 +11,12 @@ T59 = math.tan(math.radians(59))         # half of 118 deg
 # ---------------- key geometry ----------------
 r_cone = lambda z: 14 - (z - 6.7) * T30   # inner 60deg cone, O28 @ z=6.7
 rK1, rK2 = r_cone(5), r_cone(22)          # 14.98 / 5.1665 (O10.33)
-# R3 round : floor(z=5) / cone
-t1 = 3 * math.tan(math.radians(30))
-T1 = (rK1 + t1, -5.0)
-T2 = (rK1 - t1 * 0.5, -5 - t1 * math.cos(math.radians(30)))
+# R3 fillet : O28 bore (z 5 -> 6.7) / 60deg cone, virtual corner (14, -6.7)
+t1 = 3 * math.tan(math.radians(15))
+TPA = (14.0, -6.7 + t1)                                        # on O28 bore
+TB = (14 - t1 * 0.5, -6.7 - t1 * math.cos(math.radians(30)))  # on cone
+C3 = (11.0, TPA[1])
+B75 = math.tan(math.radians(7.5))
 # R2.5 fillet : cone / floor(z=22)
 t2 = 2.5 * math.tan(math.radians(30))
 T3 = (rK2 + t2 * 0.5, -22 + t2 * math.cos(math.radians(30)))
@@ -26,10 +28,10 @@ B15 = math.tan(math.radians(15))          # bulge for 60deg arc
 
 # right-half closed section (x, y, bulge)
 right = [
-    (22.5, 0, 0), (22.5, -8, 0), (18.5, -8, 0), (18.5, -10.5, 0), (19, -10.5, 0),
+    (22.5, 0, 0), (22.5, -8, 0), (18.5, -8, 0), (18.5, -10.0, 0), (19, -10.5, 0),
     (19, -14.59, 0), (7, -21.8, 0), (7, -25, 0), (2, -25, 0), (r_gate_top, -22, 0),
-    (T4[0], T4[1], B15), (T3[0], T3[1], 0), (T2[0], T2[1], -B15), (T1[0], T1[1], 0),
-    (17.5, -5, 0), (17.5, -2, 0), (r_chamf, 0, 0),
+    (T4[0], T4[1], B15), (T3[0], T3[1], 0), (TB[0], TB[1], B75), (TPA[0], TPA[1], 0),
+    (14, -5, 0), (17.5, -5, 0), (17.5, -2, 0), (r_chamf, 0, 0),
 ]
 
 def mirror(pts):
@@ -62,7 +64,7 @@ def main(out_dxf, korean_font="malgun.ttf"):
         msp.add_lwpolyline([(x, y, 0, 0, b) for x, y, b in half], format="xyseb",
                            close=True, dxfattribs={"layer": "OUTLINE"})
     # far-side circular edges seen through the cut
-    for y, r, lay in [(-2, 17.5, "OUTLINE"), (-5, 17.5, "OUTLINE"), (T2[1], T2[0], "THIN"),
+    for y, r, lay in [(-2, 17.5, "OUTLINE"), (-5, 17.5, "OUTLINE"), (TPA[1], TPA[0], "THIN"), (TB[1], TB[0], "THIN"),
                       (T3[1], T3[0], "THIN"), (-22, T4[0], "OUTLINE")]:
         msp.add_line((-r, y), (r, y), dxfattribs={"layer": lay})
     msp.add_line((0, 4), (0, -29), dxfattribs={"layer": "CENTER"})
@@ -158,8 +160,11 @@ def main(out_dxf, korean_font="malgun.ttf"):
     ang(zo, 7, -21.8, -zo + 44, "118%%d")
 
     # ---------- radii ----------
-    c3 = (T1[0], T1[1] - 3)
-    msp.add_radius_dim(center=rot(c3), radius=3, angle=120 + (90 if ROTATE else 0), location=rot((9, -9)), text="R3", **D).render()
+    am = (C3[0] + 3 * math.cos(math.radians(-15)), C3[1] + 3 * math.sin(math.radians(-15)))
+    msp.add_leader([rot(am), rot((8, -12)), rot((8, -12.01))], dimstyle="PART", dxfattribs={"layer": "DIM"})
+    tp = rot((8, -12))
+    msp.add_text("R3", height=2.5, dxfattribs={"layer": "DIM"}).set_placement(
+        (tp[0] + 0.5, tp[1] - 0.5), align=TA.TOP_LEFT)
     c25 = (T4[0], T4[1] + 2.5)
     msp.add_radius_dim(center=rot(c25), radius=2.5, angle=-35 + (90 if ROTATE else 0), location=rot((14, -27)), text="R2.5", **D).render()
 

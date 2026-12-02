@@ -83,10 +83,6 @@ def main(out_dxf, korean_font="malgun.ttf"):
         for e in list(msp):
             e.transform(m)
     rot = (lambda p: (-p[1], p[0])) if ROTATE else (lambda p: p)
-    for half in (right, mirror(right)):   # hatch created after rotation (pattern stays 45deg)
-        h = msp.add_hatch(color=8, dxfattribs={"layer": "HATCH"})
-        h.paths.add_polyline_path([(*rot((x, y)), b) for x, y, b in half], is_closed=True)
-        h.set_pattern_fill("ANSI31", scale=0.6)
 
     # ---------- helpers ----------
     def tri(x, y, n, s=2.6):

@@ -145,8 +145,8 @@ def main(out_dxf, korean_font="malgun.ttf"):
     def ang(apex_y, p_r, p_y, rad, text, **ov):
         """symmetric cone angle; p = a point on the right generatrix"""
         a = (0, apex_y)
-        dim = msp.add_angular_dim_2l(
-            base=rot((0, apex_y + rad)), line1=(rot(a), rot((-p_r, p_y))), line2=(rot(a), rot((p_r, p_y))),
+        dim = msp.add_angular_dim_3p(
+            base=rot((0, apex_y + rad)), center=rot(a), p1=rot((p_r, p_y)), p2=rot((-p_r, p_y)),
             text=text, override=ov or None, **D)
         dim.render()
     zg = -(25 + 2 / T20)                       # gate cone apex

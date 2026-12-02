@@ -42,39 +42,43 @@ def main(out_dxf, korean_font="malgun.ttf"):
     doc.units = ezdxf.units.MM
     msp = doc.modelspace()
     doc.styles.add("KOR", font=korean_font)
+    # KS line priority: 외형선 > 숨은선 > 절단선 > 중심선 > 무게중심선 > 파단선 > 치수선 > 해칭선
     L = doc.layers
-    L.add("OUTLINE", color=7, lineweight=50)
-    L.add("THIN", color=3, lineweight=18)
-    L.add("CENTER", color=1, linetype="CENTER", lineweight=18)
-    L.add("HATCH", color=8, lineweight=13)
-    L.add("DIM", color=4, lineweight=18)
-    L.add("NOTE", color=2, lineweight=18)
-    L.add("FRAME", color=7, lineweight=35)
-
+    for name, color, lt, lw in [
+        ("외형선",     3, "CONTINUOUS", 50),   # 초록 0.50
+        ("숨은선",     2, "HIDDEN",     35),   # 노랑 0.35
+        ("절단선",     1, "CENTER",     25),   # 빨강 0.25 (1점쇄선)
+        ("중심선",     1, "CENTER",     25),   # 빨강 0.25 (1점쇄선)
+        ("무게중심선", 1, "PHANTOM",    25),   # 빨강 0.25 (2점쇄선)
+        ("파단선",     7, "CONTINUOUS", 25),   # 흰색 0.25
+        ("치수선",     7, "CONTINUOUS", 25),   # 흰색 0.25
+        ("해칭선",     7, "CONTINUOUS", 25),   # 흰색 0.25
+    ]:
+        L.add(name, color=color, linetype=lt, lineweight=lw)
     ds = doc.dimstyles.new("PART")
     ds.dxf.dimtxt = 2.5; ds.dxf.dimasz = 2.0; ds.dxf.dimexe = 1.0; ds.dxf.dimexo = 0.8
     ds.dxf.dimgap = 0.6; ds.dxf.dimdec = 2; ds.dxf.dimadec = 1; ds.dxf.dimzin = 8
     ds.dxf.dimazin = 2; ds.dxf.dimtxsty = "Standard"; ds.dxf.dimtad = 1; ds.dxf.dimtih = 0
-    ds.dxf.dimtoh = 0; ds.dxf.dimclrd = 4; ds.dxf.dimclre = 4; ds.dxf.dimclrt = 7
+    ds.dxf.dimtoh = 0; ds.dxf.dimclrd = 0; ds.dxf.dimclre = 0; ds.dxf.dimclrt = 0  # BYBLOCK -> follows 치수선 layer
     ds.dxf.dimdsep = ord(".")
-    D = dict(dimstyle="PART", dxfattribs={"layer": "DIM"})
+    D = dict(dimstyle="PART", dxfattribs={"layer": "치수선"})
 
     # ---------- section view ----------
     for half in (right, mirror(right)):
         msp.add_lwpolyline([(x, y, 0, 0, b) for x, y, b in half], format="xyseb",
-                           close=True, dxfattribs={"layer": "OUTLINE"})
+                           close=True, dxfattribs={"layer": "외형선"})
     # far-side circular edges seen through the cut
-    for y, r, lay in [(-2, 17.5, "OUTLINE"), (-5, 17.5, "OUTLINE"), (TPA[1], TPA[0], "THIN"), (TB[1], TB[0], "THIN"),
-                      (T3[1], T3[0], "THIN"), (-22, T4[0], "OUTLINE")]:
+    for y, r, lay in [(-2, 17.5, "외형선"), (-5, 17.5, "외형선"), (TPA[1], TPA[0], "치수선"), (TB[1], TB[0], "치수선"),
+                      (T3[1], T3[0], "치수선"), (-22, T4[0], "외형선")]:
         msp.add_line((-r, y), (r, y), dxfattribs={"layer": lay})
-    msp.add_line((0, 4), (0, -29), dxfattribs={"layer": "CENTER"})
+    msp.add_line((0, 4), (0, -29), dxfattribs={"layer": "중심선"})
 
     # ---------- bottom view (seen from gate side) ----------
     cy = -90
     for d in (45, 38, 14, 4):
-        msp.add_circle((0, cy), d / 2, dxfattribs={"layer": "OUTLINE"})
-    msp.add_line((-26, cy), (26, cy), dxfattribs={"layer": "CENTER"})
-    msp.add_line((0, cy - 26), (0, cy + 26), dxfattribs={"layer": "CENTER"})
+        msp.add_circle((0, cy), d / 2, dxfattribs={"layer": "외형선"})
+    msp.add_line((-26, cy), (26, cy), dxfattribs={"layer": "중심선"})
+    msp.add_line((0, cy - 26), (0, cy + 26), dxfattribs={"layer": "중심선"})
 
     # rotate drawn geometry; annotations below are created directly in rotated coords
     from ezdxf.math import Matrix44
@@ -89,15 +93,15 @@ def main(out_dxf, korean_font="malgun.ttf"):
         """revision triangle with number"""
         x, y = rot((x, y))
         msp.add_lwpolyline([(x - s / 2, y), (x + s / 2, y), (x, y + s * 0.87)], close=True,
-                           dxfattribs={"layer": "NOTE"})
-        msp.add_text(str(n), height=s * 0.45, dxfattribs={"layer": "NOTE"}).set_placement(
+                           dxfattribs={"layer": "치수선"})
+        msp.add_text(str(n), height=s * 0.45, dxfattribs={"layer": "치수선"}).set_placement(
             (x, y + s * 0.3), align=TA.MIDDLE_CENTER)
 
     def bub(x, y, ch, r=1.9):
         """datum / inspection bubble"""
         x, y = rot((x, y))
-        msp.add_circle((x, y), r, dxfattribs={"layer": "NOTE"})
-        msp.add_text(ch, height=2.2, dxfattribs={"layer": "NOTE"}).set_placement(
+        msp.add_circle((x, y), r, dxfattribs={"layer": "치수선"})
+        msp.add_text(ch, height=2.2, dxfattribs={"layer": "치수선"}).set_placement(
             (x, y), align=TA.MIDDLE_CENTER)
 
     def hdim(x1, x2, ref_y, y, text, **ov):
@@ -157,9 +161,9 @@ def main(out_dxf, korean_font="malgun.ttf"):
 
     # ---------- radii ----------
     am = (C3[0] + 3 * math.cos(math.radians(-15)), C3[1] + 3 * math.sin(math.radians(-15)))
-    msp.add_leader([rot(am), rot((8, -12)), rot((8, -12.01))], dimstyle="PART", dxfattribs={"layer": "DIM"})
+    msp.add_leader([rot(am), rot((8, -12)), rot((8, -12.01))], dimstyle="PART", dxfattribs={"layer": "치수선"})
     tp = rot((8, -12))
-    msp.add_text("R3", height=2.5, dxfattribs={"layer": "DIM"}).set_placement(
+    msp.add_text("R3", height=2.5, dxfattribs={"layer": "치수선"}).set_placement(
         (tp[0] + 0.5, tp[1] - 0.5), align=TA.TOP_LEFT)
     c25 = (T4[0], T4[1] + 2.5)
     msp.add_radius_dim(center=rot(c25), radius=2.5, angle=-35 + (90 if ROTATE else 0), location=rot((14, -27)), text="R2.5", **D).render()
@@ -169,13 +173,13 @@ def main(out_dxf, korean_font="malgun.ttf"):
     for i in range(3):
         x0 = -10.5 + i * 2.2
         msp.add_lwpolyline([rot((x0, -21.2)), rot((x0 + 2.0, -21.2)), rot((x0 + 1.0, -22.9))], close=True,
-                           dxfattribs={"layer": "NOTE"})
-    msp.add_line(rot((-4.3, -21.2)), rot((-2.6, -23.4)), dxfattribs={"layer": "NOTE"})
+                           dxfattribs={"layer": "치수선"})
+    msp.add_line(rot((-4.3, -21.2)), rot((-2.6, -23.4)), dxfattribs={"layer": "치수선"})
 
     lp = rot((-15, -33.5)) if not ROTATE else (33, -30)
     msp.add_leader([rot((-7, -25)), lp, (lp[0] + 14, lp[1])], dimstyle="PART",
-                   dxfattribs={"layer": "NOTE"})
-    msp.add_text("면취 불가", height=2.5, dxfattribs={"layer": "NOTE", "style": "KOR"}).set_placement(
+                   dxfattribs={"layer": "치수선"})
+    msp.add_text("면취 불가", height=2.5, dxfattribs={"layer": "치수선", "style": "KOR"}).set_placement(
         (lp[0] + 1, lp[1] + 0.5), align=TA.BOTTOM_LEFT)
 
     doc.saveas(out_dxf)

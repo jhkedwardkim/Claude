@@ -48,7 +48,7 @@ def main(out_dxf, korean_font="malgun.ttf"):
         doc.linetypes.add("HIDDEN", pattern=[9.525, 6.35, -3.175], description="Hidden __ __ __")
     L = doc.layers
     for name, color, lt, lw in [
-        ("외형선",     3, "CONTINUOUS", 50),   # 초록 0.50
+        ("외형선",     7, "CONTINUOUS", 50),   # 흰색 0.50
         ("숨은선",     2, "HIDDEN",     35),   # 노랑 0.35
         ("절단선",     1, "CENTER",     25),   # 빨강 0.25 (1점쇄선)
         ("중심선",     1, "CENTER",     25),   # 빨강 0.25 (1점쇄선)

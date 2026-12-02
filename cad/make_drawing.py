@@ -38,11 +38,14 @@ def mirror(pts):
     return [(-x, y, -b) for x, y, b in pts]
 
 def main(out_dxf, korean_font="malgun.ttf"):
-    doc = ezdxf.new("R2010", setup=True)
+    doc = ezdxf.new("R2010", setup=["linetypes"])
+    doc.styles.get("Standard").dxf.font = "txt"
     doc.units = ezdxf.units.MM
     msp = doc.modelspace()
     doc.styles.add("KOR", font=korean_font)
     # KS line priority: 외형선 > 숨은선 > 절단선 > 중심선 > 무게중심선 > 파단선 > 치수선 > 해칭선
+    if "HIDDEN" not in doc.linetypes:   # dashed line for 숨은선 (not in ezdxf default set)
+        doc.linetypes.add("HIDDEN", pattern=[9.525, 6.35, -3.175], description="Hidden __ __ __")
     L = doc.layers
     for name, color, lt, lw in [
         ("외형선",     3, "CONTINUOUS", 50),   # 초록 0.50
@@ -161,7 +164,7 @@ def main(out_dxf, korean_font="malgun.ttf"):
 
     # ---------- radii ----------
     am = (C3[0] + 3 * math.cos(math.radians(-15)), C3[1] + 3 * math.sin(math.radians(-15)))
-    msp.add_leader([rot(am), rot((8, -12)), rot((8, -12.01))], dimstyle="PART", dxfattribs={"layer": "치수선"})
+    msp.add_leader([rot(am), rot((8, -12))], dimstyle="PART", dxfattribs={"layer": "치수선"})
     tp = rot((8, -12))
     msp.add_text("R3", height=2.5, dxfattribs={"layer": "치수선"}).set_placement(
         (tp[0] + 0.5, tp[1] - 0.5), align=TA.TOP_LEFT)

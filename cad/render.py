@@ -7,7 +7,7 @@ from ezdxf.addons.drawing.config import Configuration, BackgroundPolicy, ColorPo
 sys.path.insert(0, ".")
 import make_drawing
 doc = make_drawing.main("/tmp/_preview.dxf", korean_font="NanumGothic.ttf")
-fig = plt.figure(figsize=(16.5, 12.5))
+fig = plt.figure(figsize=(16, 11))
 ax = fig.add_axes([0, 0, 1, 1])
 cfg = Configuration(background_policy=BackgroundPolicy.WHITE, color_policy=ColorPolicy.BLACK,
                     min_lineweight=0.15, lineweight_scaling=1.2)

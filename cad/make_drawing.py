@@ -177,41 +177,6 @@ def main(out_dxf, korean_font="malgun.ttf"):
     msp.add_text("면취 불가", height=2.5, dxfattribs={"layer": "NOTE", "style": "KOR"}).set_placement(
         (lp[0] + 1, lp[1] + 0.5), align=TA.BOTTOM_LEFT)
 
-    from ezdxf import bbox
-    ext = bbox.extents(msp)
-    NX, NY = (ext.extmin.x, ext.extmin.y - 8) if ROTATE else (36, -52)
-    notes = [
-        "NOTES",
-        "1. 단위 mm, 일반공차 KS B ISO 2768-m",
-        "2. 원 도면 사진 기준 재작성 (rev. Δ1~Δ5 표기 유지)",
-        "3. 내부 콘 60° : %%c28 @6.7 → %%c10.33 @22 (계산값)",
-        "4. 외부 콘 118° : %%c38 @14.59 → %%c14 @21.8",
-        "5. 게이트 %%c4±0.05, 40.5°±0.5° 테이퍼, ▽▽▽ 연마",
-        "6. 상단 60° 모따기 깊이 2 (상면 %%c37.31 계산값)",
-        "7. 25 (25.2) : 완성 25 / ( )는 가공 전 소재 참고치수",
-    ]
-    for i, s in enumerate(notes):
-        msp.add_text(s, height=2.4 if i == 0 else 2.0,
-                     dxfattribs={"layer": "NOTE", "style": "KOR"}).set_placement(
-            (NX, NY - i * 4), align=TA.BOTTOM_LEFT)
-
-    # ---------- frame + title block ----------
-    ext = bbox.extents(msp)
-    fx0, fy0 = ext.extmin.x - 10, ext.extmin.y - 10
-    fx1, fy1 = max(ext.extmax.x + 10, fx0 + 250), ext.extmax.y + 10
-    msp.add_lwpolyline([(fx0, fy0), (fx1, fy0), (fx1, fy1), (fx0, fy1)], close=True,
-                       dxfattribs={"layer": "FRAME"})
-    TX = fx1 - 60
-    msp.add_lwpolyline([(TX, fy0), (fx1, fy0), (fx1, fy0 + 24), (TX, fy0 + 24)], close=True,
-                       dxfattribs={"layer": "FRAME"})
-    for y in (fy0 + 8, fy0 + 16):
-        msp.add_line((TX, y), (fx1, y), dxfattribs={"layer": "FRAME"})
-    for (txt, y, h) in [("GATE INSERT (재작성 도면)", fy0 + 18.5, 3.0),
-                        ("UNIT: mm   SCALE: 1:1 (model)   3각법", fy0 + 10.5, 2.2),
-                        ("DWG: CAD-001   REV: 5", fy0 + 2.5, 2.2)]:
-        msp.add_text(txt, height=h, dxfattribs={"layer": "FRAME", "style": "KOR"}).set_placement(
-            (TX + 2, y), align=TA.BOTTOM_LEFT)
-
     doc.saveas(out_dxf)
     return doc
 

@@ -1,0 +1,253 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297"><style>
+        text { font-family: NanumGothic, 'Nanum Gothic', sans-serif; fill:#000; }
+        .thick { stroke:#000; stroke-width:0.5; stroke-linejoin:round; }
+        .thin { stroke:#000; stroke-width:0.18; }
+        .hidden { stroke:#000; stroke-width:0.3; stroke-dasharray:2.5 1.2; fill:none; }
+        .center { stroke:#000; stroke-width:0.18; stroke-dasharray:9 1.5 1.5 1.5; fill:none; }
+        .cut { stroke:#000; stroke-width:0.6; fill:none; }
+        .frame { stroke:#000; stroke-width:0.25; fill:#fff; }
+        .gsym { stroke:#000; stroke-width:0.25; fill:none; }
+        .border { stroke:#000; stroke-width:0.7; fill:none; }
+        .arrowhead { fill:#000; stroke:none; }
+        .bg { stroke:#fff; stroke-width:1.4; paint-order:stroke; }
+        </style><defs><pattern id="hatch" width="2.2" height="2.2" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="2.2" stroke="#000" stroke-width="0.15"/></pattern><clipPath id="clip1"><path d="M277.000,212.000 L304.500,212.000 L307.000,209.500 L307.000,162.000 L302.000,162.000 L302.000,152.000 L307.000,152.000 L307.000,112.000 L337.000,112.000 L337.000,84.500 L334.500,82.000 L325.250,82.000 L325.250,104.500 L317.000,109.457 L308.750,104.500 L308.750,82.000 L277.000,82.000 L277.000,97.000 L274.500,97.000 L274.500,142.000 L272.000,142.000 L272.000,192.000 L277.000,192.000 Z M247.000,212.000 L219.500,212.000 L217.000,209.500 L217.000,162.000 L222.000,162.000 L222.000,152.000 L217.000,152.000 L217.000,112.000 L187.000,112.000 L187.000,84.500 L189.500,82.000 L198.750,82.000 L198.750,104.500 L207.000,109.457 L215.250,104.500 L215.250,82.000 L247.000,82.000 L247.000,97.000 L249.500,97.000 L249.500,142.000 L252.000,142.000 L252.000,192.000 L247.000,192.000 Z"/></clipPath></defs><rect width="420" height="297" fill="#fff"/><rect x="0" y="0" width="420" height="297" fill="url(#hatch)" clip-path="url(#clip1)"/>
+<polygon points="277.000,212.000 304.500,212.000 307.000,209.500 307.000,162.000 302.000,162.000 302.000,152.000 307.000,152.000 307.000,112.000 337.000,112.000 337.000,84.500 334.500,82.000 325.250,82.000 325.250,104.500 317.000,109.457 308.750,104.500 308.750,82.000 277.000,82.000 277.000,97.000 274.500,97.000 274.500,142.000 272.000,142.000 272.000,192.000 277.000,192.000" class="thick" fill="none"/>
+<polygon points="247.000,212.000 219.500,212.000 217.000,209.500 217.000,162.000 222.000,162.000 222.000,152.000 217.000,152.000 217.000,112.000 187.000,112.000 187.000,84.500 189.500,82.000 198.750,82.000 198.750,104.500 207.000,109.457 215.250,104.500 215.250,82.000 247.000,82.000 247.000,97.000 249.500,97.000 249.500,142.000 252.000,142.000 252.000,192.000 247.000,192.000" class="thick" fill="none"/>
+<line x1="249.500" y1="97.000" x2="274.500" y2="97.000" class="thick"/>
+<line x1="249.500" y1="142.000" x2="274.500" y2="142.000" class="thick"/>
+<line x1="247.000" y1="192.000" x2="277.000" y2="192.000" class="thick"/>
+<circle cx="262.000" cy="132.000" r="5.000" class="thick" fill="none"/>
+<line x1="217.000" y1="99.500" x2="217.000" y2="82.000" class="thin"/>
+<line x1="197.000" y1="99.500" x2="197.000" y2="82.000" class="thin"/>
+<line x1="207.000" y1="114.500" x2="207.000" y2="74.500" class="center"/>
+<line x1="307.000" y1="99.500" x2="307.000" y2="82.000" class="thin"/>
+<line x1="327.000" y1="99.500" x2="327.000" y2="82.000" class="thin"/>
+<line x1="317.000" y1="114.500" x2="317.000" y2="74.500" class="center"/>
+<line x1="262.000" y1="227.000" x2="262.000" y2="67.000" class="center"/>
+<line x1="273.000" y1="212.000" x2="350.000" y2="212.000" class="thin"/>
+<line x1="273.000" y1="192.000" x2="350.000" y2="192.000" class="thin"/>
+<line x1="348.000" y1="192.000" x2="348.000" y2="212.000" class="thin"/>
+<polygon points="348.000,192.000 348.450,194.800 347.550,194.800" class="arrowhead"/>
+<polygon points="348.000,212.000 347.550,209.200 348.450,209.200" class="arrowhead"/>
+<g transform="translate(347.000 202.000) rotate(-90)"><text x="-1.085" y="0" font-size="3.5">4</text></g>
+<line x1="273.000" y1="192.000" x2="350.000" y2="192.000" class="thin"/>
+<line x1="273.000" y1="142.000" x2="350.000" y2="142.000" class="thin"/>
+<line x1="348.000" y1="142.000" x2="348.000" y2="192.000" class="thin"/>
+<polygon points="348.000,142.000 348.450,144.800 347.550,144.800" class="arrowhead"/>
+<polygon points="348.000,192.000 347.550,189.200 348.450,189.200" class="arrowhead"/>
+<g transform="translate(347.000 167.000) rotate(-90)"><text x="-2.170" y="0" font-size="3.5">10</text></g>
+<line x1="308.000" y1="212.000" x2="362.000" y2="212.000" class="thin"/>
+<line x1="308.000" y1="162.000" x2="362.000" y2="162.000" class="thin"/>
+<line x1="360.000" y1="162.000" x2="360.000" y2="212.000" class="thin"/>
+<polygon points="360.000,162.000 360.450,164.800 359.550,164.800" class="arrowhead"/>
+<polygon points="360.000,212.000 359.550,209.200 360.450,209.200" class="arrowhead"/>
+<g transform="translate(359.000 187.000) rotate(-90)"><text x="-2.170" y="0" font-size="3.5">10</text></g>
+<line x1="308.000" y1="162.000" x2="362.000" y2="162.000" class="thin"/>
+<line x1="308.000" y1="152.000" x2="362.000" y2="152.000" class="thin"/>
+<line x1="360.000" y1="145.000" x2="360.000" y2="169.000" class="thin"/>
+<polygon points="360.000,152.000 359.550,149.200 360.450,149.200" class="arrowhead"/>
+<polygon points="360.000,162.000 360.450,164.800 359.550,164.800" class="arrowhead"/>
+<g transform="translate(359.000 148.000) rotate(-90)"><text x="-4.076" y="0" font-size="3.5">2</text><text x="-1.406" y="-1.575" font-size="2.17">+0.1</text><text x="-1.406" y="0.700" font-size="2.17">0</text></g>
+<line x1="308.000" y1="212.000" x2="374.000" y2="212.000" class="thin"/>
+<line x1="338.000" y1="112.000" x2="374.000" y2="112.000" class="thin"/>
+<line x1="372.000" y1="112.000" x2="372.000" y2="212.000" class="thin"/>
+<polygon points="372.000,112.000 372.450,114.800 371.550,114.800" class="arrowhead"/>
+<polygon points="372.000,212.000 371.550,209.200 372.450,209.200" class="arrowhead"/>
+<g transform="translate(371.000 162.000) rotate(-90)"><text x="-9.088" y="0" font-size="3.5">20.00</text><text x="2.261" y="-1.575" font-size="2.17">0</text><text x="2.261" y="0.700" font-size="2.17">-0.02</text></g>
+<line x1="338.000" y1="112.000" x2="374.000" y2="112.000" class="thin"/>
+<line x1="335.500" y1="82.000" x2="374.000" y2="82.000" class="thin"/>
+<line x1="372.000" y1="82.000" x2="372.000" y2="112.000" class="thin"/>
+<polygon points="372.000,82.000 372.450,84.800 371.550,84.800" class="arrowhead"/>
+<polygon points="372.000,112.000 371.550,109.200 372.450,109.200" class="arrowhead"/>
+<g transform="translate(371.000 97.000) rotate(-90)"><text x="-1.085" y="0" font-size="3.5">6</text></g>
+<line x1="305.500" y1="212.000" x2="388.000" y2="212.000" class="thin"/>
+<line x1="335.500" y1="82.000" x2="388.000" y2="82.000" class="thin"/>
+<line x1="386.000" y1="82.000" x2="386.000" y2="212.000" class="thin"/>
+<polygon points="386.000,82.000 386.450,84.800 385.550,84.800" class="arrowhead"/>
+<polygon points="386.000,212.000 385.550,209.200 386.450,209.200" class="arrowhead"/>
+<g transform="translate(385.000 147.000) rotate(-90)"><text x="-10.850" y="0" font-size="3.5">26.00±0.02</text></g>
+<line x1="248.000" y1="97.000" x2="258.000" y2="97.000" class="thin"/>
+<line x1="248.000" y1="82.000" x2="258.000" y2="82.000" class="thin"/>
+<line x1="256.000" y1="75.000" x2="256.000" y2="104.000" class="thin"/>
+<polygon points="256.000,82.000 255.550,79.200 256.450,79.200" class="arrowhead"/>
+<polygon points="256.000,97.000 256.450,99.800 255.550,99.800" class="arrowhead"/>
+<g transform="translate(255.000 78.500) rotate(-90)"><text x="-1.085" y="0" font-size="3.5">3</text></g>
+<line x1="187.000" y1="84.500" x2="187.000" y2="60.000" class="thin"/>
+<line x1="337.000" y1="84.500" x2="337.000" y2="60.000" class="thin"/>
+<line x1="187.000" y1="62.000" x2="337.000" y2="62.000" class="thin"/>
+<polygon points="187.000,62.000 189.800,61.550 189.800,62.450" class="arrowhead"/>
+<polygon points="337.000,62.000 334.200,62.450 334.200,61.550" class="arrowhead"/>
+<g transform="translate(262.000 61.000) rotate(0)"><text x="-10.846" y="0" font-size="3.5">ø30.00</text><text x="2.674" y="-1.575" font-size="2.17">-0.007</text><text x="2.674" y="0.700" font-size="2.17">-0.020</text></g>
+<line x1="249.500" y1="81.000" x2="249.500" y2="70.000" class="thin"/>
+<line x1="274.500" y1="81.000" x2="274.500" y2="70.000" class="thin"/>
+<line x1="242.500" y1="72.000" x2="281.500" y2="72.000" class="thin"/>
+<polygon points="249.500,72.000 246.700,72.450 246.700,71.550" class="arrowhead"/>
+<polygon points="274.500,72.000 277.300,71.550 277.300,72.450" class="arrowhead"/>
+<g transform="translate(262.000 71.000) rotate(0)"><text x="-2.170" y="0" font-size="3.5">ø5</text></g>
+<line x1="252.000" y1="193.000" x2="252.000" y2="223.000" class="thin"/>
+<line x1="272.000" y1="193.000" x2="272.000" y2="223.000" class="thin"/>
+<line x1="245.000" y1="221.000" x2="279.000" y2="221.000" class="thin"/>
+<polygon points="252.000,221.000 249.200,221.450 249.200,220.550" class="arrowhead"/>
+<polygon points="272.000,221.000 274.800,220.550 274.800,221.450" class="arrowhead"/>
+<g transform="translate(286.000 220.000) rotate(0)"><text x="-10.846" y="0" font-size="3.5">ø4.000</text><text x="2.674" y="-1.575" font-size="2.17">+0.012</text><text x="2.674" y="0.700" font-size="2.17">0</text></g>
+<line x1="247.000" y1="213.000" x2="247.000" y2="230.000" class="thin"/>
+<line x1="277.000" y1="213.000" x2="277.000" y2="230.000" class="thin"/>
+<line x1="240.000" y1="228.000" x2="284.000" y2="228.000" class="thin"/>
+<polygon points="247.000,228.000 244.200,228.450 244.200,227.550" class="arrowhead"/>
+<polygon points="277.000,228.000 279.800,227.550 279.800,228.450" class="arrowhead"/>
+<g transform="translate(278.000 227.000) rotate(0)"><text x="-2.170" y="0" font-size="3.5">ø6</text></g>
+<line x1="222.000" y1="163.000" x2="222.000" y2="237.000" class="thin"/>
+<line x1="302.000" y1="163.000" x2="302.000" y2="237.000" class="thin"/>
+<line x1="222.000" y1="235.000" x2="302.000" y2="235.000" class="thin"/>
+<polygon points="222.000,235.000 224.800,234.550 224.800,235.450" class="arrowhead"/>
+<polygon points="302.000,235.000 299.200,235.450 299.200,234.550" class="arrowhead"/>
+<g transform="translate(262.000 234.000) rotate(0)"><text x="-3.255" y="0" font-size="3.5">ø16</text></g>
+<line x1="217.000" y1="210.500" x2="217.000" y2="244.000" class="thin"/>
+<line x1="307.000" y1="210.500" x2="307.000" y2="244.000" class="thin"/>
+<line x1="217.000" y1="242.000" x2="307.000" y2="242.000" class="thin"/>
+<polygon points="217.000,242.000 219.800,241.550 219.800,242.450" class="arrowhead"/>
+<polygon points="307.000,242.000 304.200,242.450 304.200,241.550" class="arrowhead"/>
+<g transform="translate(262.000 241.000) rotate(0)"><text x="-10.846" y="0" font-size="3.5">ø18.00</text><text x="2.674" y="-1.575" font-size="2.17">-0.006</text><text x="2.674" y="0.700" font-size="2.17">-0.017</text></g>
+<polygon points="307.000,243.800 307.000,240.200 309.520,242.000" fill="#000"/>
+<line x1="308.800" y1="242.000" x2="312.000" y2="242.000" class="thin"/>
+<rect x="312.000" y="239.250" width="5.500" height="5.500" class="frame" fill="none"/>
+<text x="314.750" y="243.250" font-size="3.5" text-anchor="middle" font-weight="normal" class="">A</text>
+<polygon points="207.000,82.000 205.404,79.656 206.219,79.274" class="arrowhead"/>
+<polyline points="207.000,82.000 192.000,50.000 182.000,50.000 125.758,50.000" class="thin" fill="none"/>
+<text x="126.258" y="49.000" font-size="3.3" text-anchor="start" font-weight="normal" class="">2-M4 TAP DP3.5 (ø3.3 DP4.5)</text>
+<polygon points="258.500,135.500 256.703,137.694 256.106,137.020" class="arrowhead"/>
+<polyline points="258.500,135.500 197.000,190.000 187.000,190.000 144.336,190.000" class="thin" fill="none"/>
+<text x="144.836" y="189.000" font-size="3.2" text-anchor="start" font-weight="normal" class="">ø2 관통 (누출 배출, 지면에 수직)</text>
+<polygon points="218.250,210.750 215.529,209.951 215.916,209.139" class="arrowhead"/>
+<polyline points="218.250,210.750 202.000,203.000 192.000,203.000 183.064,203.000" class="thin" fill="none"/>
+<text x="183.564" y="202.000" font-size="3.2" text-anchor="start" font-weight="normal" class="">C0.5</text>
+<polygon points="322.700,112.400 326.300,112.400 324.500,114.920" fill="#000"/>
+<line x1="324.500" y1="114.200" x2="324.500" y2="118.400" class="thin"/>
+<rect x="321.750" y="118.400" width="5.500" height="5.500" class="frame" fill="none"/>
+<text x="324.500" y="122.400" font-size="3.5" text-anchor="middle" font-weight="normal" class="">B</text>
+<rect x="341.000" y="115.000" width="6.000" height="6.000" class="frame" fill="none"/>
+<line x1="341.816" y1="120.016" x2="346.184" y2="120.016" class="gsym"/>
+<line x1="344.000" y1="120.016" x2="344.000" y2="115.648" class="gsym"/>
+<rect x="347.000" y="115.000" width="11.184" height="6.000" class="frame" fill="none"/>
+<text x="352.592" y="119.188" font-size="3.3" text-anchor="middle" font-weight="normal" class="">0.01</text>
+<rect x="358.184" y="115.000" width="6.000" height="6.000" class="frame" fill="none"/>
+<text x="361.184" y="119.188" font-size="3.3" text-anchor="middle" font-weight="normal" class="">A</text>
+<line x1="341.000" y1="118.000" x2="336.000" y2="112.500" class="thin"/>
+<polygon points="336.000,112.400 338.785,112.935 338.477,113.781" class="arrowhead"/>
+<rect x="215.000" y="218.000" width="6.000" height="6.000" class="frame" fill="none"/>
+<circle cx="218.000" cy="221.000" r="2.100" class="gsym" fill="none"/>
+<circle cx="218.000" cy="221.000" r="1.092" class="gsym" fill="none"/>
+<rect x="221.000" y="218.000" width="13.230" height="6.000" class="frame" fill="none"/>
+<text x="227.615" y="222.188" font-size="3.3" text-anchor="middle" font-weight="normal" class="">ø0.01</text>
+<rect x="234.230" y="218.000" width="6.000" height="6.000" class="frame" fill="none"/>
+<text x="237.230" y="222.188" font-size="3.3" text-anchor="middle" font-weight="normal" class="">A</text>
+<line x1="240.230" y1="221.000" x2="245.000" y2="221.000" class="thin"/>
+<rect x="341.000" y="58.000" width="6.000" height="6.000" class="frame" fill="none"/>
+<circle cx="344.000" cy="61.000" r="2.100" class="gsym" fill="none"/>
+<circle cx="344.000" cy="61.000" r="1.092" class="gsym" fill="none"/>
+<rect x="347.000" y="58.000" width="13.230" height="6.000" class="frame" fill="none"/>
+<text x="353.615" y="62.188" font-size="3.3" text-anchor="middle" font-weight="normal" class="">ø0.02</text>
+<rect x="360.230" y="58.000" width="6.000" height="6.000" class="frame" fill="none"/>
+<text x="363.230" y="62.188" font-size="3.3" text-anchor="middle" font-weight="normal" class="">A</text>
+<line x1="341.000" y1="61.000" x2="339.000" y2="62.000" class="thin"/>
+<g transform="rotate(-90 216.700 187.000)"><polyline points="214.612,183.400 216.700,187.000 220.840,179.800" class="gsym" fill="none"/><line x1="214.612" y1="183.400" x2="218.788" y2="183.400" class="gsym"/><line x1="220.840" y1="179.800" x2="227.840" y2="179.800" class="gsym"/><text x="221.140" y="179.000" font-size="2.6">Ra 0.4</text></g>
+<g transform="rotate(-90 186.700 97.000)"><polyline points="184.612,93.400 186.700,97.000 190.840,89.800" class="gsym" fill="none"/><line x1="184.612" y1="93.400" x2="188.788" y2="93.400" class="gsym"/><line x1="190.840" y1="89.800" x2="197.840" y2="89.800" class="gsym"/><text x="191.140" y="89.000" font-size="2.6">Ra 0.8</text></g>
+<polygon points="199.500,112.200 198.168,114.704 197.451,114.160" class="arrowhead"/>
+<polyline points="199.500,112.200 184.500,132.000 182.000,132.000 181.000,132.000" class="thin" fill="none"/>
+<text x="181.500" y="131.000" font-size="3.5" text-anchor="start" font-weight="normal" class=""></text>
+<g><polyline points="172.412,128.400 174.500,132.000 178.640,124.800" class="gsym" fill="none"/><line x1="172.412" y1="128.400" x2="176.588" y2="128.400" class="gsym"/><line x1="178.640" y1="124.800" x2="185.640" y2="124.800" class="gsym"/><text x="178.940" y="124.000" font-size="2.6">Ra 0.4</text></g>
+<polygon points="272.000,167.000 274.800,166.550 274.800,167.450" class="arrowhead"/>
+<polyline points="272.000,167.000 289.500,167.000 292.000,167.000 293.000,167.000" class="thin" fill="none"/>
+<text x="292.500" y="166.000" font-size="3.5" text-anchor="start" font-weight="normal" class=""></text>
+<g><polyline points="292.412,163.200 294.500,166.800 298.640,159.600" class="gsym" fill="none"/><line x1="292.412" y1="163.200" x2="296.588" y2="163.200" class="gsym"/><line x1="298.640" y1="159.600" x2="305.640" y2="159.600" class="gsym"/><text x="298.940" y="158.800" font-size="2.6">Ra 0.2</text></g>
+<text x="262.000" y="36.000" font-size="4.2" text-anchor="middle" font-weight="bold" class="">전단면도 A-A</text>
+<circle cx="97.000" cy="118.000" r="75.000" class="thick" fill="none"/>
+<path d="M82.000,47.069 A72.500,72.500 0 0 0 82.000,188.931" class="thick" fill="none"/>
+<path d="M112.000,188.931 A72.500,72.500 0 0 0 112.000,47.069" class="thick" fill="none"/>
+<line x1="82.000" y1="44.515" x2="82.000" y2="191.485" class="thick"/>
+<circle cx="42.000" cy="118.000" r="8.250" class="thick" fill="none"/>
+<path d="M40.264,108.152 A10.000,10.000 0 1 0 51.848,116.264" class="thin" fill="none"/>
+<line x1="42.000" y1="104.000" x2="42.000" y2="132.000" class="center"/>
+<line x1="112.000" y1="44.515" x2="112.000" y2="191.485" class="thick"/>
+<circle cx="152.000" cy="118.000" r="8.250" class="thick" fill="none"/>
+<path d="M150.264,108.152 A10.000,10.000 0 1 0 161.848,116.264" class="thin" fill="none"/>
+<line x1="152.000" y1="104.000" x2="152.000" y2="132.000" class="center"/>
+<circle cx="97.000" cy="118.000" r="12.500" class="thick" fill="none"/>
+<circle cx="97.000" cy="118.000" r="10.000" class="thick" fill="none"/>
+<circle cx="97.000" cy="118.000" r="45.000" class="hidden" fill="none"/>
+<circle cx="97.000" cy="118.000" r="55.000" class="center" fill="none"/>
+<line x1="15.000" y1="118.000" x2="179.000" y2="118.000" class="center"/>
+<line x1="97.000" y1="36.000" x2="97.000" y2="200.000" class="center"/>
+<line x1="82.000" y1="43.515" x2="82.000" y2="32.000" class="thin"/>
+<line x1="112.000" y1="43.515" x2="112.000" y2="32.000" class="thin"/>
+<line x1="82.000" y1="34.000" x2="112.000" y2="34.000" class="thin"/>
+<polygon points="82.000,34.000 84.800,33.550 84.800,34.450" class="arrowhead"/>
+<polygon points="112.000,34.000 109.200,34.450 109.200,33.550" class="arrowhead"/>
+<g transform="translate(97.000 33.000) rotate(0)"><text x="-4.076" y="0" font-size="3.5">6</text><text x="-1.406" y="-1.575" font-size="2.17">+0.1</text><text x="-1.406" y="0.700" font-size="2.17">0</text></g>
+<polygon points="58.109,156.891 56.830,159.422 56.101,158.893" class="arrowhead"/>
+<polyline points="58.109,156.891 37.000,186.000 31.000,186.000 11.586,186.000" class="thin" fill="none"/>
+<text x="12.086" y="185.000" font-size="3.3" text-anchor="start" font-weight="normal" class="">P.C.D ø22</text>
+<polygon points="47.850,112.150 47.953,109.316 48.836,109.491" class="arrowhead"/>
+<polyline points="47.850,112.150 57.000,66.000 51.000,66.000 33.632,66.000" class="thin" fill="none"/>
+<text x="34.132" y="65.000" font-size="3.3" text-anchor="start" font-weight="normal" class="">2-M4 TAP</text>
+<rect x="32.632" y="67.000" width="6.000" height="6.000" class="frame" fill="none"/>
+<circle cx="35.632" cy="70.000" r="1.680" class="gsym" fill="none"/>
+<line x1="33.112" y1="70.000" x2="38.152" y2="70.000" class="gsym"/>
+<line x1="35.632" y1="67.480" x2="35.632" y2="72.520" class="gsym"/>
+<rect x="38.632" y="67.000" width="11.184" height="6.000" class="frame" fill="none"/>
+<text x="44.224" y="71.188" font-size="3.3" text-anchor="middle" font-weight="normal" class="">ø0.1</text>
+<rect x="49.816" y="67.000" width="6.000" height="6.000" class="frame" fill="none"/>
+<text x="52.816" y="71.188" font-size="3.3" text-anchor="middle" font-weight="normal" class="">A</text>
+<rect x="55.816" y="67.000" width="6.000" height="6.000" class="frame" fill="none"/>
+<text x="58.816" y="71.188" font-size="3.3" text-anchor="middle" font-weight="normal" class="">B</text>
+<text x="97.000" y="208.000" font-size="4.2" text-anchor="middle" font-weight="bold" class="">상면도</text>
+<line x1="13.000" y1="118.000" x2="8.000" y2="118.000" class="cut"/>
+<text x="10.000" y="115.500" font-size="4" text-anchor="middle" font-weight="bold" class="">A</text>
+<line x1="181.000" y1="118.000" x2="186.000" y2="118.000" class="cut"/>
+<text x="184.000" y="115.500" font-size="4" text-anchor="middle" font-weight="bold" class="">A</text>
+<g><polyline points="362.912,36.400 365.000,40.000 369.140,32.800" class="gsym" fill="none"/><line x1="362.912" y1="36.400" x2="367.088" y2="36.400" class="gsym"/><line x1="369.140" y1="32.800" x2="376.140" y2="32.800" class="gsym"/><text x="369.440" y="32.000" font-size="2.6">Ra 1.6</text></g>
+<text x="385.000" y="34.000" font-size="6" text-anchor="start" font-weight="normal" class="">(</text>
+<g><polyline points="389.912,32.400 392.000,36.000 396.140,28.800" class="gsym" fill="none"/><line x1="389.912" y1="32.400" x2="394.088" y2="32.400" class="gsym"/><line x1="396.140" y1="28.800" x2="403.140" y2="28.800" class="gsym"/><text x="396.440" y="28.000" font-size="2.6"></text></g>
+<text x="400.000" y="34.000" font-size="6" text-anchor="start" font-weight="normal" class="">)</text>
+<rect x="10.000" y="10.000" width="400.000" height="277.000" class="border" fill="none"/>
+<line x1="210.000" y1="5.000" x2="210.000" y2="10.000" class="border"/>
+<line x1="210.000" y1="287.000" x2="210.000" y2="292.000" class="border"/>
+<line x1="5.000" y1="148.500" x2="10.000" y2="148.500" class="border"/>
+<line x1="410.000" y1="148.500" x2="415.000" y2="148.500" class="border"/>
+<rect x="230.000" y="247.000" width="180.000" height="40.000" class="border" fill="none"/>
+<line x1="230.000" y1="255.000" x2="410.000" y2="255.000" class="thin"/>
+<line x1="230.000" y1="263.000" x2="410.000" y2="263.000" class="thin"/>
+<line x1="230.000" y1="271.000" x2="410.000" y2="271.000" class="thin"/>
+<line x1="230.000" y1="279.000" x2="410.000" y2="279.000" class="thin"/>
+<line x1="252.000" y1="247.000" x2="252.000" y2="287.000" class="thin"/>
+<line x1="320.000" y1="247.000" x2="320.000" y2="287.000" class="thin"/>
+<line x1="342.000" y1="247.000" x2="342.000" y2="287.000" class="thin"/>
+<text x="241.000" y="252.200" font-size="3.0" text-anchor="middle" font-weight="normal" class="">품 명</text>
+<text x="254.000" y="252.200" font-size="3.4" text-anchor="start" font-weight="bold" class="">밸브핀 가이드 부시 (연습용)</text>
+<text x="331.000" y="252.200" font-size="3.0" text-anchor="middle" font-weight="normal" class="">도 번</text>
+<text x="344.000" y="252.200" font-size="3.2" text-anchor="start" font-weight="normal" class="">HR-PR-002</text>
+<text x="241.000" y="260.200" font-size="3.0" text-anchor="middle" font-weight="normal" class="">재 질</text>
+<text x="254.000" y="260.200" font-size="3.4" text-anchor="start" font-weight="normal" class="">SKD61 / HRC 50±2</text>
+<text x="331.000" y="260.200" font-size="3.0" text-anchor="middle" font-weight="normal" class="">척 도</text>
+<text x="344.000" y="260.200" font-size="3.2" text-anchor="start" font-weight="normal" class="">5 : 1</text>
+<text x="241.000" y="268.200" font-size="3.0" text-anchor="middle" font-weight="normal" class="">수 량</text>
+<text x="254.000" y="268.200" font-size="3.4" text-anchor="start" font-weight="normal" class="">1 EA</text>
+<text x="331.000" y="268.200" font-size="3.0" text-anchor="middle" font-weight="normal" class="">투상법</text>
+<text x="344.000" y="268.200" font-size="3.2" text-anchor="start" font-weight="normal" class="">제3각법</text>
+<text x="241.000" y="276.200" font-size="3.0" text-anchor="middle" font-weight="normal" class="">단 위</text>
+<text x="254.000" y="276.200" font-size="3.4" text-anchor="start" font-weight="normal" class="">mm</text>
+<text x="331.000" y="276.200" font-size="3.0" text-anchor="middle" font-weight="normal" class="">일반공차</text>
+<text x="344.000" y="276.200" font-size="3.2" text-anchor="start" font-weight="normal" class="">ISO 2768-mK</text>
+<text x="241.000" y="284.200" font-size="3.0" text-anchor="middle" font-weight="normal" class="">비 고</text>
+<text x="254.000" y="284.200" font-size="3.4" text-anchor="start" font-weight="normal" class="">실무 연습용 가상 도면</text>
+<text x="331.000" y="284.200" font-size="3.0" text-anchor="middle" font-weight="normal" class="">작성일</text>
+<text x="344.000" y="284.200" font-size="3.2" text-anchor="start" font-weight="normal" class="">2026-12-04</text>
+<text x="18.000" y="222.000" font-size="4.0" text-anchor="start" font-weight="bold" class="">주 기 (NOTES)</text>
+<text x="18.000" y="229.000" font-size="3.3" text-anchor="start" font-weight="normal" class="">1. 재질: SKD61 (H13 상당), 진공열처리 HRC 50±2</text>
+<text x="18.000" y="234.600" font-size="3.3" text-anchor="start" font-weight="normal" class="">2. ø4 H7 가이드 구멍은 열처리 후 호닝/래핑, 진원도 0.002</text>
+<text x="18.000" y="240.200" font-size="3.3" text-anchor="start" font-weight="normal" class="">3. 밸브핀(ø4 g5)과 틈새 0.005~0.015 목표 – 수지 누설·소착 방지</text>
+<text x="18.000" y="245.800" font-size="3.3" text-anchor="start" font-weight="normal" class="">4. 높이 20.00(-0.02)은 매니폴드 조립 높이 기준, 성적서에 실측 기재</text>
+<text x="18.000" y="251.400" font-size="3.3" text-anchor="start" font-weight="normal" class="">5. 지시없는 모따기 C0.3, 날카로운 모서리 Burr 제거</text>
+<text x="18.000" y="257.000" font-size="3.3" text-anchor="start" font-weight="normal" class="">6. 헤드 하면(B) 안쪽 모서리 R0.3 이하 – B면 밀착 확보</text>
+<text x="18.000" y="262.600" font-size="3.3" text-anchor="start" font-weight="normal" class="">7. 일반공차: KS B ISO 2768-mK / 지시없는 표면거칠기 Ra 1.6</text>
+<text x="15.000" y="17.000" font-size="3.0" text-anchor="start" font-weight="normal" class="">PRACTICE DRAWING 02</text></svg>
